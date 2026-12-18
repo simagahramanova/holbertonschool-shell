@@ -1,1 +1,2 @@
-
+//print current working directory in absolute path
+pwd
