@@ -1,2 +1,2 @@
 #!/bin/bash
-chgrp -R staff ./*; sudo chown -R vincent ./*
+sudo chown -R vincent:staff ./*
