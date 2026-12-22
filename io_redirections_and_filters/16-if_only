@@ -1,2 +1,0 @@
-#!/bin/bash
-find . -user guillaume -name hello -exec sudo chown vincent hello {} +
